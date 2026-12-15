@@ -14,5 +14,5 @@ __pycache__/
 *.txt
 *.xlsx
 *.csv
-
+*.sqlite3
 
