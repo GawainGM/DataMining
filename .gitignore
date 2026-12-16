@@ -13,6 +13,5 @@ __pycache__/
 # 忽略特定后缀的文件
 *.txt
 *.xlsx
-*.csv
 *.sqlite3
 
